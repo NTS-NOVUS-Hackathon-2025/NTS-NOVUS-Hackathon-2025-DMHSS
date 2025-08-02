@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=SupportiveChatbotWithTracker
+comment1.params=
+comment1.target=SupportiveChatbotWithTracker()
+comment2.params=
+comment2.target=javax.swing.JPanel\ createChatbotPanel()
+comment3.params=
+comment3.target=javax.swing.JPanel\ createIncidentTrackerPanel()
+comment4.params=
+comment4.target=void\ sendMessage()
+comment5.params=prompt
+comment5.target=java.util.concurrent.CompletableFuture\ getAIResponse(java.lang.String)
+comment6.params=text
+comment6.target=java.lang.String\ escapeJson(java.lang.String)
+comment7.params=
+comment7.target=void\ logIncident()
+comment8.params=
+comment8.target=void\ updateIncidentStats()
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10
